@@ -1,5 +1,7 @@
 # Carte Meteo Lora 1
 
+*2026-05-19 - 2026-05-30*
+
 Solar and battery powered LoRa weather station
 
 ## IC List
@@ -13,6 +15,11 @@ Solar and battery powered LoRa weather station
 - HTU21D (Humidity and temperature sensor)
 - BQ25798 (1s battery charger with MPPT)
 - TPS6282 (SMPS)
+
+## Related repositories
+
+- [Galacs/weather-client-arduino](https://github.com/Galacs/weather-client-arduino) (weather station firmware)
+- [Galacs/weather-server-stack](https://github.com/Galacs/weather-server-stack) (weather server)
 
 ## Top preview
 
